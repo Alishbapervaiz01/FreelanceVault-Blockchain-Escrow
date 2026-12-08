@@ -54,8 +54,5 @@ The `frontend/index.html` file provides a browser demo with sample data and Clie
 ## Important implementation note
 The frontend is a **standalone simulation**. It uses sample/in-memory data and does not connect to or call the Solidity contract, MetaMask, or a live blockchain. Its simulated actions do not transfer real cryptocurrency. The Solidity contract should be compiled and tested separately in Remix VM unless a blockchain integration is added later.
 
-## Screenshots
-Add screenshots of the working project in a `screenshots/` folder and link them here before final submission.
-
 ## Repository
 Add the final GitHub repository URL here after uploading the project.
